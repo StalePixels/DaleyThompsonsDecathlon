@@ -8,9 +8,19 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 You need the original game as `DECATHLN.TAP`. The program reads its texts, pictures and tables from that file, and has none of them itself. You must own the original or be allowed to use it.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Daley's Decathlon Enhancer](https://spun.nextbestnetwork.com/catalogue/6v9tsi). On a Next with SPUN:
+
+```
+.spun get 6v9tsi
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/6v9tsi/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/daley_thompsons_decathlon](https://www.stalepixels.com/dev/spooge/daley_thompsons_decathlon/).
+
 ## Play
 
-Put `DaleyThompsonsDecathlon.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `DECATHLN.TAP` is not in the same folder, the program downloads it once, over WiFi.
+Open `DaleyThompsonsDecathlon.nex` in the NextZXOS Browser. If `DECATHLN.TAP` is not in the same folder, the program downloads it once, over WiFi.
 
 First choose the day, as you chose a side of the tape:
 
