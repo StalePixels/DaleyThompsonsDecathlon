@@ -1,0 +1,15 @@
+{
+ "regions": [
+  {"name": "day1", "page": 48, "first": "0x4000",
+   "pieces": [{"file": 1, "offset": 265, "length": 48616}]},
+  {"name": "day2", "page": 54, "first": "0x4000",
+   "pieces": [{"file": 1, "offset": 49083, "length": 48616}]}
+ ],
+ "groups": [
+  {"name": "day1", "region": "day1", "page": 78, "pages": 0, "pictures": []},
+  {"name": "day2", "region": "day2", "page": 78, "pages": 0, "pictures": []}
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": []
+}

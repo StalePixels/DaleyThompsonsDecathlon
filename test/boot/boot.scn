@@ -1,0 +1,10 @@
+# The start-up beside the original: Layer 2 has the loading screen.
+put $DECATHLON_GAME/build/release/DaleyThompsonsDecathlon.nex /deca/deca.nex
+put $DECATHLON_GAME/original/DECATHLN.TAP /deca/DECATHLN.TAP
+autostart .cd "/deca"
+autostart .nexload deca.nex
+no-network
+mame -nothrottle
+seconds 14
+timeout 60
+layer2 11.5 loading
