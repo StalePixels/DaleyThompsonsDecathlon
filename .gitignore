@@ -9,6 +9,7 @@ __pycache__/
 /src/own.h
 /src/disk/pics.h
 /src/disk/regions.h
+/src/disk/own.h
 
 # The original files.
 /original/
